@@ -12,7 +12,6 @@ Documentation and repository organization only. `index.html` is unchanged.
 - Documentation in `docs/`: usage guide, architecture overview and deployment notes.
 - `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1) and `SECURITY.md`.
 - Issue templates for bug reports and content corrections, and a pull request template.
-- CI workflow that checks `index.html` is present at the repository root and validates local links in Markdown files.
 - Dependabot configuration for GitHub Actions updates.
 - `.gitattributes` that stops Git from converting line endings in `index.html`.
 - `.editorconfig` and `.gitignore`.

@@ -45,7 +45,7 @@ If your change does not touch `index.html`, confirm that it is unchanged:
 git diff --stat -- index.html   # should print nothing
 ```
 
-For documentation changes, preview the Markdown on GitHub (or in your editor) and check that relative links resolve. CI also checks local links in Markdown files.
+For documentation changes, preview the Markdown on GitHub (or in your editor) and check that relative links resolve.
 
 ## Pull requests
 
