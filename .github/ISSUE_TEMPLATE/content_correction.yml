@@ -1,0 +1,40 @@
+name: Content correction
+description: A wrong answer, a missing or mislabelled question, or a broken video link.
+body:
+  - type: dropdown
+    id: unit
+    attributes:
+      label: Unit
+      options:
+        - Unit 4 (Integration)
+        - Unit 5 (Logarithmic, exponential and inverse trig functions)
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Section and question
+      description: The section and exercise number, or the question link from the address bar.
+      placeholder: e.g. 5.3 question 9, or https://mrmckean.vercel.app/#53-9
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The answer shown does not match the question
+        - The question or instruction clip is wrong or missing
+        - A required question is missing, or one is listed that is not required
+        - The textbook page number is wrong
+        - A video link or timestamp is wrong
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What is shown now, and what should be shown instead?
+    validations:
+      required: true

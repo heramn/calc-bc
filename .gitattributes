@@ -1,0 +1,6 @@
+# Normalize line endings for text files.
+* text=auto eol=lf
+
+# index.html is the production site and must stay byte-identical.
+# Never convert its line endings on checkout or commit.
+index.html -text

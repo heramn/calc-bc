@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue
+    url: https://github.com/heramn/calc-bc/blob/main/SECURITY.md
+    about: Please report security problems privately by email, as described in SECURITY.md.
+  - name: Usage guide
+    url: https://github.com/heramn/calc-bc/blob/main/docs/usage.md
+    about: How navigation, answers, progress, videos and themes work.

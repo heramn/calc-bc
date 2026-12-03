@@ -1,0 +1,57 @@
+name: Bug report
+description: Something in the viewer does not work or looks wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. For a wrong answer or missing question, use the **Content correction** template instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the question link (for example `https://mrmckean.vercel.app/#41-3`) if it helps.
+      placeholder: |
+        1. Open ...
+        2. Press ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you see it?
+      options:
+        - Live site (mrmckean.vercel.app)
+        - Local copy (opened as a file)
+        - Local copy (served over HTTP)
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Safari 18 on iPhone 15, Chrome 131 on Windows 11
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Light
+        - Dark
+        - Both
+        - Not relevant
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or other details
+      description: Paste screenshots or console errors if you have them.

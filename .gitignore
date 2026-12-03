@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+
+# Vercel CLI project link (do not commit)
+.vercel/
+
+# Local environment files
+.env
+.env.*
+
+# Node, in case tooling is ever run locally
+node_modules/
+npm-debug.log*
+
+# Logs and temporary files
+*.log
+*.tmp
