@@ -151,8 +151,19 @@ select:hover{border-color:var(--accent)}
 .keys{font-size:12px;color:var(--muted);white-space:nowrap;margin-left:6px}
 kbd{font:500 11px var(--font-mono);border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--surface)}
 
-@media (max-width:1280px){.keys{display:none}}
-@media (max-width:1280px) and (min-width:761px){.top-row{grid-template-columns:minmax(0,1fr) auto}.chips{grid-column:1/-1;max-width:none;order:3}}
+@media (max-width:1280px){.keys{display:none}.logo,#bhead{display:none}}
+@media (max-width:1120px) and (min-width:761px){.chip .t{display:none}}
+@media (max-width:980px) and (min-width:761px){.top-row{grid-template-columns:minmax(0,1fr) auto}.chips{grid-column:1/-1;max-width:none;order:3}}
+@media (max-height:780px) and (min-width:761px){
+  .top{margin-top:8px;padding:8px 12px 11px}
+  .chip{padding:6px 9px 10px}.chip .t{display:none}
+  .logo{width:36px;height:36px;font-size:23px}
+  .count .big{font-size:30px}.theme{width:36px;height:36px}
+  main{padding:8px 0 10px}.card{gap:8px}
+  .qhead h2{font-size:25px}
+  .vbtn,select{min-height:36px}
+  .btn{min-height:40px}.nav{padding:7px 8px}
+}
 @media (max-width:760px), (max-height:560px){
   body{height:auto;min-height:100dvh;overflow:auto;padding-bottom:12px}
   main{display:block;padding-bottom:0}
@@ -202,7 +213,6 @@ kbd{font:500 11px var(--font-mono);border:1px solid var(--line2);border-bottom-w
       <div>
         <div class="eyebrow" id="eyebrow"></div>
         <div class="titlerow"><h2 id="qtitle"></h2><span class="pill" id="pill" hidden><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3.5"/></svg>Done</span></div>
-        <div class="sub" id="qsub"></div>
       </div>
       <div class="tools">
         <button class="vbtn" id="vbtn" type="button" aria-expanded="false" aria-controls="vpop" hidden><svg viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z"/></svg><span id="vlbl">Videos</span></button>
@@ -338,9 +348,8 @@ function render(){
   $('left').textContent = TOTAL - nd;
   $('doneTxt').textContent = nd + ' of ' + TOTAL + ' done';
   $('progbar').style.width = (100 * nd / TOTAL) + '%';
-  $('eyebrow').textContent = s.id + ' · ' + s.title;
+  $('eyebrow').textContent = s.id + ' · ' + s.title + (q.page ? ' · Textbook page ' + q.page : '');
   $('qtitle').textContent = 'Question ' + q.n;
-  $('qsub').textContent = q.page ? 'Textbook page ' + q.page : ''; $('qsub').hidden = !q.page;
   paintVideos(s);
   const body = document.createElement('div'); body.className = 'inner'; $('qbody').textContent = ''; $('qbody').appendChild(body);
   if (s.note){ const n = document.createElement('div'); n.className = 'note'; n.innerHTML = '<b>Assignment note:</b> '; n.append(s.note); body.appendChild(n); }
